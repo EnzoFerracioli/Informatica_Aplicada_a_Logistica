@@ -98,6 +98,18 @@ Com base na base de dados sobre expectativa de vida em diversos países, elabore
 
 ---
 
+## Regressão Linear com Temperatura x Receita
+
+<img width="1672" height="941" alt="Infográfico corporativo_ sorvete e temperatura" src="https://github.com/user-attachments/assets/8dab0f9d-948a-4ac4-8912-c97b23000ec1" />
+
+[**Acessar arquivos do Excel**](https://github.com/EnzoFerracioli/Informatica_Aplicada_a_Logistica/blob/ebada02aa45e061906be07a135bff2fbdb571870/Temperatura%20x%20Receita%20-%20Sorvete.xlsx)
+
+[**Acessar arquivos do Google Colab**](Temperatura_x_Receita_Sorvete.ipynb)
+
+Nesta atividade, usei uma base de dados pública com 500 registros de temperatura e receita de uma sorveteria (fonte) para investigar se dias mais quentes estão associados a vendas maiores. Primeiro fiz a análise no Excel, com um gráfico de dispersão e linha de tendência, e depois repliquei o modelo no Google Colab, para comparar os resultados. Em ambos, a reta ajustada foi y = 21,44x + 44,30 e o R² foi 0,98, o que indica uma relação positiva muito forte: cada 1 °C a mais está associado a cerca de 21 unidades a mais de receita.
+
+---
+
 ## Regressão Linear com horas de estudo e notas dos Alunos
 
 <img width="1672" height="941" alt="Dashboard de Regressão Linear em Excel e Colab" src="https://github.com/user-attachments/assets/f5315458-e3fe-4331-b0db-53a2569dd194" />
