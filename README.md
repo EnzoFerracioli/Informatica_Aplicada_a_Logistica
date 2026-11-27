@@ -13,7 +13,7 @@ Este repositório reúne parte das atividades desenvolvidas ao longo da discipli
 - [Elabração de dashboard com base na expectativa de vida no mundo](#elaboração-de-dashboard-sobre-expectativa-de-vida-no-power-bi)
 - [Regressão Linear com Horas de Estudo e Notas dos Alunos](#regressão-linear-com-horas-de-estudo-e-notas-dos-alunos)
 - [Dashboard Investimentos Captados - SEADE](#dashboard-com-a-base-de-dados-de-investimentos-captados---seade)
-
+- [Regressão Linear com Temperatura x Receita}(#regressão-linear-com-temperatura-x-receita)
 ---
 
 ## Apresentação Pessoal em equipe
